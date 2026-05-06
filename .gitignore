@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Model Files (These are too large for GitHub)
+*.pth
+*.pt
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
